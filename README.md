@@ -57,8 +57,8 @@ js/
 | Entrada por teclado e mouse | `input.js`, `update.js` |
 
 ## Links
-- Slides: _(adicionar)_
-- Vídeo de demonstração: _(adicionar)_
+- Slides: [Link](https://github.com/Yan-Freitas/Cristais-do-Vale)
+- Vídeo de demonstração: [Link](https://drive.google.com/file/d/1X4J0P9pJsSyBkNWFsDYf5OC3sva913Lg/view?usp=sharing)
 
 ## Equipe
 Yan de Freitas Candido
