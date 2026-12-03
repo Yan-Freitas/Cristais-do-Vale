@@ -1,6 +1,6 @@
-# 💎 Cristais do Vale – Jogo 3D em WebGL puro
+# 💎 Cristais do Vale – Jogo 3D em WebGL
 
-Jogo 3D em primeira pessoa feito **somente com WebGL2 (GLSL ES 3.00)** e JavaScript, sem three.js ou qualquer biblioteca gráfica.
+Jogo 3D em primeira pessoa feito **somente com WebGL2 (GLSL ES 3.00)** e JavaScript.
 Colete os 10 cristais antes que o tempo (150 s) acabe, desviando dos espinhos vermelhos que patrulham o vale. Você tem 3 vidas.
 
 ## Controles
@@ -16,11 +16,8 @@ O jogo carrega os modelos `.obj` com `fetch` e usa módulos ES, então precisa s
 
 1. Clone o repositório: `git clone <URL-DO-REPOSITORIO>`
 2. Entre na pasta e inicie um servidor local: `python3 -m http.server`
-   (alternativas: `npx serve`, extensão Live Server do VS Code)
 3. Abra `http://localhost:8000` em um navegador com WebGL2 (Chrome, Edge ou Firefox).
 4. Clique na tela para capturar o mouse e jogar.
-
-Também funciona hospedado no GitHub Pages (Settings → Pages → branch `main`, pasta `/root`).
 
 ## Estrutura do projeto
 ```
@@ -57,7 +54,7 @@ js/
 | Entrada por teclado e mouse | `input.js`, `update.js` |
 
 ## Links
-- Slides: [Link](https://github.com/Yan-Freitas/Cristais-do-Vale)
+- Slides: [Link](https://docs.google.com/presentation/d/15ClDZBvbVatpOr6WQuJmIwRkHj59-A5BJ_smkVVSNS8/edit?usp=sharing)
 - Vídeo de demonstração: [Link](https://drive.google.com/file/d/1X4J0P9pJsSyBkNWFsDYf5OC3sva913Lg/view?usp=sharing)
 
 ## Equipe
