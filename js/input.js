@@ -1,10 +1,10 @@
-/* Entrada: teclado, mouse (pointer lock) e clique nas telas de menu. */
+// Entrada: teclado, mouse (pointer lock) e clique nas telas de menu. 
 import { CONFIG } from "./config.js";
 import { canvas } from "./webgl.js";
 import { player, game, resetGame } from "./state.js";
 import { overlay, setStatus } from "./ui.js";
 
-/** Teclas pressionadas no momento, indexadas por event.code (ex.: keys.KeyW). */
+// Teclas pressionadas no momento, indexadas por event.code (ex.: keys.KeyW). 
 export const keys = {};
 
 export function initInput() {

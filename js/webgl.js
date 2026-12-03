@@ -1,4 +1,4 @@
-/* Utilitários WebGL: contexto, programa de shaders, malhas, texturas e desenho. */
+// Utilitários WebGL: contexto, programa de shaders, malhas, texturas e desenho. 
 import { VERTEX_SHADER, FRAGMENT_SHADER } from "./shaders.js";
 
 export const canvas = document.getElementById("canvas");
@@ -32,7 +32,7 @@ for (const name of ["uModel", "uViewProjection", "uUVScale", "uLightPosition", "
   uniform[name] = gl.getUniformLocation(program, name);
 }
 
-/** Envia vértices intercalados (pos3 + normal3 + uv2) para a GPU. */
+// Envia vértices intercalados (pos3 + normal3 + uv2) para a GPU. 
 export function createMesh(vertexData) {
   const vao = gl.createVertexArray();
   gl.bindVertexArray(vao);
@@ -49,7 +49,7 @@ export function createMesh(vertexData) {
   return { vao, vertexCount: vertexData.length / 8 };
 }
 
-/** Cria uma textura 64x64 RGB a partir de uma função (x, y) → [r, g, b]. */
+// Cria uma textura 64x64 RGB a partir de uma função (x, y) → [r, g, b]. 
 export function createTexture(pixelFunction) {
   const SIZE = 64;
   const pixels = new Uint8Array(SIZE * SIZE * 3);
@@ -68,7 +68,7 @@ export function createTexture(pixelFunction) {
   return texture;
 }
 
-/** Desenha uma malha com uma matriz de modelo e um material. */
+// Desenha uma malha com uma matriz de modelo e um material. 
 export function drawMesh(mesh, modelMatrix, material) {
   gl.uniformMatrix4fv(uniform.uModel, false, modelMatrix);
   gl.uniform1i(uniform.uMode, material.mode);
@@ -81,7 +81,7 @@ export function drawMesh(mesh, modelMatrix, material) {
   gl.drawArrays(gl.TRIANGLES, 0, mesh.vertexCount);
 }
 
-/** Ajusta o canvas ao tamanho da janela e devolve a proporção (largura / altura). */
+// Ajusta o canvas ao tamanho da janela e devolve a proporção (largura / altura). 
 export function resizeCanvas() {
   const { clientWidth: width, clientHeight: height } = canvas;
   if (canvas.width !== width || canvas.height !== height) {

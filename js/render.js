@@ -1,15 +1,15 @@
-/* Renderização: câmera, luz em movimento e desenho da cena. */
+// Renderização: câmera, luz em movimento e desenho da cena. 
 import { CONFIG, PILLARS, PILLAR_SIZE } from "./config.js";
 import { mat4 } from "./mat4.js";
 import { gl, uniform, drawMesh, resizeCanvas } from "./webgl.js";
 import { player, game } from "./state.js";
 
-/** Luz pontual que orbita o cenário (requisito: fonte de luz em movimento). */
+//Luz pontual que orbita o cenário (requisito: fonte de luz em movimento). 
 function getLightPosition(time) {
   return [Math.cos(time * 0.4) * 25, 12 + Math.sin(time * 0.8) * 3, Math.sin(time * 0.4) * 25];
 }
 
-/** Matriz de visão da câmera em primeira pessoa: R_x(-pitch) · R_y(-yaw) · T(-posição). */
+// Matriz de visão da câmera em primeira pessoa: R_x(-pitch) · R_y(-yaw) · T(-posição). 
 function getViewMatrix() {
   return mat4.multiplyAll(
     mat4.rotateX(-player.pitch),

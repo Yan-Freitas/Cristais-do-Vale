@@ -1,4 +1,4 @@
-/* Ponto de entrada: carrega os recursos e executa o laço principal. */
+//Ponto de entrada: carrega os recursos e executa o laço principal. 
 import { loadAssets } from "./assets.js";
 import { initInput } from "./input.js";
 import { resetGame, game } from "./state.js";

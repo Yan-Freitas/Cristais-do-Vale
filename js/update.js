@@ -1,10 +1,10 @@
-/* Lógica do jogo: movimento, colisões, coleta, inimigos e fim de partida. */
+// Lógica do jogo: movimento, colisões, coleta, inimigos e fim de partida. 
 import { CONFIG, PILLARS } from "./config.js";
 import { player, game, placeEnemy } from "./state.js";
 import { keys } from "./input.js";
 import { setStatus, updateHud } from "./ui.js";
 
-/** Retorna +1, -1 ou 0 conforme as teclas pressionadas. */
+// Retorna +1, -1 ou 0 conforme as teclas pressionadas. 
 function axis(positiveKeys, negativeKeys) {
   const pressed = list => list.some(code => keys[code]);
   return (pressed(positiveKeys) ? 1 : 0) - (pressed(negativeKeys) ? 1 : 0);
@@ -26,7 +26,7 @@ function movePlayer(dt) {
   player.z = Math.max(-limit, Math.min(limit, player.z));
 }
 
-/** Colisão simples: empurra o jogador para fora da caixa do pilar. */
+// Colisão simples: empurra o jogador para fora da caixa do pilar. 
 function pushPlayerOutOfPillars() {
   const half = CONFIG.pillarCollisionHalf;
   for (const [pillarX, pillarZ] of PILLARS) {
@@ -62,7 +62,7 @@ function updateEnemies(dt) {
   }
 }
 
-/** Avança a simulação em dt segundos. */
+// Avança a simulação em dt segundos. 
 export function update(dt) {
   game.elapsed += dt;
   movePlayer(dt);

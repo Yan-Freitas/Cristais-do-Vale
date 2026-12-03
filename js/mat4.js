@@ -1,11 +1,11 @@
-/* Álgebra linear: matrizes 4x4 em Float32Array, ordem column-major (como o WebGL espera). */
+//Álgebra linear: matrizes 4x4 em Float32Array, ordem column-major (como o WebGL espera). 
 
 export const mat4 = {
   identity() {
     return new Float32Array([1,0,0,0,  0,1,0,0,  0,0,1,0,  0,0,0,1]);
   },
 
-  /** Produto a · b (aplica b primeiro, depois a). */
+  //Produto a · b (aplica b primeiro, depois a). 
   multiply(a, b) {
     const out = new Float32Array(16);
     for (let col = 0; col < 4; col++) {
@@ -18,7 +18,7 @@ export const mat4 = {
     return out;
   },
 
-  /** multiplyAll(T, R, S) = T · R · S */
+  // multiplyAll(T, R, S) = T · R · S 
   multiplyAll(...matrices) {
     return matrices.reduce((acc, m) => mat4.multiply(acc, m));
   },
@@ -49,7 +49,7 @@ export const mat4 = {
     return m;
   },
 
-  /** Projeção perspectiva (fov vertical em radianos). */
+  // Projeção perspectiva (fov vertical em radianos). 
   perspective(fov, aspect, near, far) {
     const f = 1 / Math.tan(fov / 2);
     const m = new Float32Array(16);

@@ -8,7 +8,7 @@
  * Retorna um Float32Array intercalado: posição(3) + normal(3) + uv(2) por vértice.
  */
 
-/** Baixa um arquivo .obj e converte em dados de vértices. */
+// Baixa um arquivo .obj e converte em dados de vértices. 
 export async function loadOBJ(url) {
   const response = await fetch(url);
   if (!response.ok) throw new Error(`Não foi possível carregar ${url}`);
@@ -30,7 +30,7 @@ export function parseOBJ(text) {
   }
   return new Float32Array(vertexData);
 
-  /** Converte "v/vt/vn" em um objeto {position, uv, normal}. */
+  // Converte "v/vt/vn" em um objeto {position, uv, normal}. 
   function parseCorner(token) {
     const idx = token.split("/");
     return {

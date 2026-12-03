@@ -1,4 +1,4 @@
-/* Estado do jogo: jogador, cristais, inimigos, vidas e tempo. */
+// Estado do jogo: jogador, cristais, inimigos, vidas e tempo. 
 import { CONFIG, PILLARS } from "./config.js";
 
 export const player = { x: 0, z: 0, yaw: 0, pitch: 0 };
@@ -44,7 +44,7 @@ function createEnemy() {
   return enemy;
 }
 
-/** Posiciona o inimigo na sua órbita circular. */
+// Posiciona o inimigo na sua órbita circular. 
 export function placeEnemy(enemy) {
   enemy.x = enemy.centerX + Math.cos(enemy.angle) * enemy.radius;
   enemy.z = enemy.centerZ + Math.sin(enemy.angle) * enemy.radius;

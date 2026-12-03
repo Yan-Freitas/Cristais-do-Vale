@@ -1,4 +1,4 @@
-/* Interface em HTML: telas de menu/pausa/fim e HUD (contador, vidas, tempo). */
+// Interface em HTML: telas de menu/pausa/fim e HUD (contador, vidas, tempo). 
 import { CONFIG } from "./config.js";
 import { game } from "./state.js";
 

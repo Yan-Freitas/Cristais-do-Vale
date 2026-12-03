@@ -1,9 +1,9 @@
-/* Recursos do jogo: malhas (código + arquivos OBJ), texturas procedurais e materiais. */
+// Recursos do jogo: malhas (código + arquivos OBJ), texturas procedurais e materiais. 
 import { MODE } from "./config.js";
 import { createMesh, createTexture } from "./webgl.js";
 import { loadOBJ } from "./obj-loader.js";
 
-/** Cubo 1x1x1 centrado na origem, montado manualmente (6 faces × 2 triângulos). */
+// Cubo 1x1x1 centrado na origem, montado manualmente (6 faces × 2 triângulos).
 function buildCubeData() {
   // Cada face: normal (n) e dois eixos tangentes (u, v) com u × v = n.
   const faces = [
@@ -28,7 +28,7 @@ function buildCubeData() {
   return new Float32Array(data);
 }
 
-/** Plano 1x1 no eixo XZ, normal para cima (escalado para virar o chão). */
+// Plano 1x1 no eixo XZ, normal para cima (escalado para virar o chão). 
 function buildPlaneData() {
   const vertex = (x, z, u, v) => [x, 0, z, 0, 1, 0, u, v];
   return new Float32Array([
@@ -37,7 +37,7 @@ function buildPlaneData() {
   ]);
 }
 
-/** Ruído pseudoaleatório determinístico (usado nas texturas). */
+// Ruído pseudoaleatório determinístico (usado nas texturas). 
 function noise(x, y) {
   const s = Math.sin(x * 12.9898 + y * 78.233) * 43758.5453;
   return s - Math.floor(s);
@@ -61,7 +61,7 @@ function createBrickTexture() {
   });
 }
 
-/** Carrega os modelos OBJ e cria malhas, texturas e materiais. */
+// Carrega os modelos OBJ e cria malhas, texturas e materiais.
 export async function loadAssets() {
   const [crystalData, spikeData] = await Promise.all([
     loadOBJ("models/crystal.obj"),
