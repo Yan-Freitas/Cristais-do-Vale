@@ -1,0 +1,15 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1226; color: #eef; font-family: system-ui, sans-serif; }
+canvas     { display: block; width: 100%; height: 100%; }
+
+/* Contador de cristais, vidas e tempo */
+#hud { position: fixed; top: 12px; left: 14px; font-size: 18px; text-shadow: 0 1px 4px #000; }
+
+/* Mira no centro da tela */
+#cross { position: fixed; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px; border-radius: 50%; background: #fff8; pointer-events: none; }
+
+/* Telas de menu / pausa / vitória / derrota */
+#overlay {
+  position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+  text-align: center; font-size: 18px; line-height: 1.6; cursor: pointer; background: rgba(5, 8, 20, .72);
+}
+#overlay h1 { margin: 0 0 8px; font-size: 34px; }

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cristais do Vale – Jogo 3D em WebGL puro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <div id="cross"></div>
+  <div id="hud"></div>
+  <div id="overlay">Carregando…</div>
+
+  <!-- Aviso caso a página seja aberta por duplo clique (file://): módulos e fetch exigem servidor local. -->
+  <script>
+    if (location.protocol === "file:") {
+      document.getElementById("overlay").innerHTML =
+        "<div><h1>Use um servidor local</h1>Na pasta do projeto, rode:<br><code>python3 -m http.server</code><br>" +
+        "e abra <b>http://localhost:8000</b></div>";
+    }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

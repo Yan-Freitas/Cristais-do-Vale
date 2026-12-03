@@ -1,0 +1,12 @@
+# Espinho (pirâmide). A base é um quadrilátero: o leitor a triangula.
+o spike
+v  1 -0.8  1
+v -1 -0.8  1
+v -1 -0.8 -1
+v  1 -0.8 -1
+v  0  1.2  0
+f 5 2 1
+f 5 3 2
+f 5 4 3
+f 5 1 4
+f 1 2 3 4
